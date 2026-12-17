@@ -1,0 +1,11 @@
+{
+  "name": "ludo-royale-server",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-06-01",
+  "durable_objects": { "bindings": [{ "name": "LOBBY", "class_name": "Lobby" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Lobby"] }],
+  "vars": {
+    "BOT_FILL_SECONDS": "25",
+    "ALLOW_SAME_IP": "0"
+  }
+}
